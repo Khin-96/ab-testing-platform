@@ -1,4 +1,4 @@
-# A/B Test Analysis Engine (Glovo-style)
+# A/B Test Analysis Engine 
 
 This is a comprehensive A/B testing analysis toolkit designed for growth and product analysts. It provides beyond-the-basics analysis, including pre-experiment power analysis and SRM detection, common in fast-scaling tech companies.
 
